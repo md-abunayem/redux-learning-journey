@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Form Validation</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h2>Registration Form</h2>
+    <form id="myForm" onsubmit="return validateForm()">
+      <input type="text" id="name" placeholder="Name" /><br />
+      <input type="email" id="email" placeholder="Email" /><br />
+      <input type="password" id="password" placeholder="Password" /><br />
+      <input type="password" id="confirm" placeholder="Confirm Password" /><br />
+      <label><input type="checkbox" id="terms" /> Accept Terms</label><br />
+      <button type="submit">Submit</button>
+    </form>
+    <p id="error"></p>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

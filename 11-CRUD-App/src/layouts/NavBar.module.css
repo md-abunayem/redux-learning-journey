@@ -1,0 +1,12 @@
+.navContainer{
+    height: 6rem;
+    background-color: grey;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 0 30%;
+}
+
+.navContainer a {
+    text-decoration: none;
+} 
