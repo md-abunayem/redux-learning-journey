@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Password Validation</title>
+</head>
+
+<body>
+  <div class="container">
+    <h2>Passwored Validation</h2>
+    <input type="password" name="password" id="password" placeholder="Enter your  password">
+    <button onclick="validatePassword()">Validate</button>
+
+    <ul id="message">
+      <li id="length">❌ Minimum 8 characters</li>
+      <li id="uppercase">❌ At Least one uppercase latter</li>
+      <li id="lowercase">❌ At Least one lowercase latter</li>
+      <li id="number">❌ At Least one number</li>
+      <li id="special">❌ At least one special character</li>
+    </ul>
+    <div id="result"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,1 @@
+redux-learning-journey is a collection of structured examples and mini-projects built with React and Redux Toolkit. It serves as a personal learning journal, showcasing concepts like slices, store configuration, and React-Redux hooks, with clean architecture and scalable code practices.
